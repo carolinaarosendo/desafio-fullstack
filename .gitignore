@@ -1,0 +1,19 @@
+cat > .gitignore <<'EOF'
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backend (Go)
+backend/bin/
+backend/*.exe
+backend/data/*.json
+
+# Frontend (Node)
+node_modules/
+frontend/dist/
+.env
+.env.local
+*.log
+EOF
